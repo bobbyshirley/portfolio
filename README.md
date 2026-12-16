@@ -5,6 +5,7 @@ A single-page social media and digital marketing portfolio. Plain HTML and CSS, 
 ## Files
 
 - `index.html` is the whole site. Edit text and links directly in this file.
+- `photo.jpg` is the round photo at the top. `about.jpg` is the portrait in the About section. Replace either file to change them.
 
 ## Deploy to Vercel
 
